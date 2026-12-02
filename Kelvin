@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelvin Tech - Web Developer in Lagos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0A2458;color:#fff}
+a{color:#fff;text-decoration:none}
+nav{display:flex;justify-content:space-between;padding:20px 5%;background:#081D46;position:sticky;top:0}
+.logo{font-size:24px;font-weight:bold}.logo span{color:#FF8A00}
+nav ul{display:flex;list-style:none;gap:20px}
+.hero{padding:70px 5%;text-align:center}
+.hero h1{font-size:48px;line-height:1.2}.hero h1 span{color:#FF8A00}
+.hero p{margin:20px 0;color:#D0D8EA}
+.btn{background:#FF8A00;padding:13px 28px;border-radius:8px;display:inline-block;font-weight:bold}
+.btn2{background:transparent;border:1px solid #fff;padding:13px 28px;border-radius:8px;display:inline-block;margin-left:10px}
+section{padding:60px 5%}
+h2{text-align:center;font-size:32px;margin-bottom:10px}h2 span{color:#FF8A00}
+.sub{text-align:center;color:#D0D8EA;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#122F6B;padding:25px;border-radius:14px}
+.card h3{margin-bottom:10px;color:#FF8A00}.card p{color:#D0D8EA;line-height:1.6}
+.project{background:#fff;color:#111;border-radius:14px;overflow:hidden}
+.project img{width:100%;height:170px;object-fit:cover}
+.project div{padding:18px}
+.project h3{margin-bottom:8px}.project p{font-size:14px;color:#555}
+.skill
